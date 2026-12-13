@@ -1,5 +1,7 @@
 # Austrian German
 
+*Source code is kept private and is available on request.*
+
 ### Four releases that treat Austrian German as a language variety of its own
 
 <p align="center"><img src="figures/releases.png" width="100%" alt="Four releases"></p>
